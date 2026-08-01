@@ -283,22 +283,7 @@ with home_tab:
 
     st.divider()
 
-    # -------------------------------
-    # Footer
-    # -------------------------------
-
-    st.markdown(
-        """
-        <div class="footer">
-
-        🧠 <b>MindWell AI</b><br>
-
-        Built with ❤️ using Streamlit | Scikit-Learn | Plotly
-
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
+     
 
 # ==========================================
 # DASHBOARD TAB
